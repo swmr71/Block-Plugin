@@ -1,0 +1,12 @@
+name: SectionMarkBlocker
+version: ${project.version}
+main: com.clusters_prj.sectionmarkblocker.SectionMarkBlockerPlugin
+description: Prevents server crashes caused by section marks (§) in commands
+authors:
+  - ryu
+api-version: 1.20
+
+permissions:
+  sectionmarkblocker.bypass:
+    description: Allows bypassing section mark check
+    default: op
